@@ -1,0 +1,42 @@
+I want to apply for this mission: About the job
+Full Stack Developer
+Job Description:
+ Our client, a growing organisation within the technology sector, is seeking an experienced Full Stack Developer to contribute to the design and delivery of modern cloud-based software solutions in a fast-paced environment.
+Job Responsibilities
+Design, develop and deliver high-quality software features across both backend and frontend components
+Take ownership of features from initial requirements through to deployment and ongoing optimisation
+Collaborate with senior technical staff and cross-functional teams to define scalable and maintainable solutions
+Build and maintain APIs, ensuring performance, security and reliability
+Contribute to frontend development, creating responsive and user-friendly interfaces
+Participate in code reviews, testing and continuous improvement of development practices
+Work within an agile environment, contributing to iterative delivery and continuous feedback cycles
+Engage with stakeholders to understand requirements and translate them into technical solutions
+Experience Required
+Minimum 5+ years’ experience in a full stack or software engineering role
+Proven experience delivering end-to-end software solutions in production environments
+Strong backend development experience using modern frameworks (e.g. .NET or similar)
+Experience working with relational databases and writing efficient queries
+Solid frontend development experience with modern JavaScript frameworks (e.g. React or similar)
+Experience working in cloud-based environments (e.g. Azure or similar platforms)
+Demonstrated ability to work independently with strong ownership of deliverables
+Experience working within agile or fast-paced delivery teams
+Desirable Skills
+Experience building multi-tenant or SaaS-based applications
+Familiarity with CI/CD pipelines and modern development tools
+Understanding of DevOps practices and cloud-native architecture
+Exposure to automated testing and quality assurance practices
+Experience working in small, high-performing engineering teams
+Knowledge of modern UI/UX principles and component-based architecture
+Educational Requirements
+Third level degree in Computer Science, Software Engineering or a related discipline
+HOW TO APPLY:
+If you are interested in this role, please apply for this role with your updated CV
+About the company
+Fruition Group Ireland company logo
+Fruition Group Ireland
+171,251 followers
+Follow
+Staffing and Recruiting  11-50 employees  16 on LinkedIn
+We provide innovative talent solutions for high-growth markets, connecting exceptional people with ambitious companies to drive success.
+Our focus is on advancing careers and supporting transformative, future-focused businesses in Ireland, Europe, the UK and US. We specialise across 3 core areas: technology, finance and strategic change and transformation.
+By partnering with us, businesses can adapt, protect, and lead in a rapidly changing world.
